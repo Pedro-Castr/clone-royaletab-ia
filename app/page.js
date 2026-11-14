@@ -12,6 +12,8 @@ async function contarCommits() {
     const resposta = await fetch(`https://api.github.com/repos/${repositorio}/commits?per_page=1`, {
       headers,
       next: { revalidate },
+      // Não deixa uma lentidão da API do GitHub segurar a renderização da página.
+      signal: AbortSignal.timeout(3000),
     });
     if (!resposta.ok) return null;
 
