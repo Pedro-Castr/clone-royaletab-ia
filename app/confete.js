@@ -11,9 +11,14 @@ export default function Confete() {
   const [terminou, setTerminou] = useState(false);
 
   useEffect(() => {
-    if (terminou || window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+    if (
+      terminou ||
+      window.matchMedia("(prefers-reduced-motion: reduce)").matches
+    )
+      return;
 
-    const atualizar = () => setTamanho({ width: window.innerWidth, height: window.innerHeight });
+    const atualizar = () =>
+      setTamanho({ width: window.innerWidth, height: window.innerHeight });
     atualizar();
     window.addEventListener("resize", atualizar);
     return () => window.removeEventListener("resize", atualizar);

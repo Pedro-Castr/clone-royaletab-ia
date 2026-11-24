@@ -16,9 +16,13 @@ npm install
 npm run dev
 npm run build
 npm run start
+npm run lint          # ESLint (eslint-config-next + eslint-config-prettier)
+npm run format        # formata os arquivos com o Prettier
+npm run format:check  # só verifica a formatação, sem alterar arquivos
 ```
 
 ## Convenções
 
 - Mantenha o código mínimo e siga as convenções atuais do Next.js: Server Components por padrão, `"use client"` só onde há interatividade, `next/font` para fontes e `metadata` exportado para o `<head>`.
 - Textos, commits e interface ficam em português.
+- Antes de commitar, rode `npm run format` e `npm run lint`; o código deve passar sem erros.
