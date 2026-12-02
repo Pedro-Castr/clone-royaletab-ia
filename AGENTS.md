@@ -24,5 +24,6 @@ npm run format:check  # só verifica a formatação, sem alterar arquivos
 ## Convenções
 
 - Mantenha o código mínimo e siga as convenções atuais do Next.js: Server Components por padrão, `"use client"` só onde há interatividade, `next/font` para fontes e `metadata` exportado para o `<head>`.
+- Sempre responda em português.
 - Textos, commits e interface ficam em português.
 - Antes de commitar, rode `npm run format` e `npm run lint`; o código deve passar sem erros.
