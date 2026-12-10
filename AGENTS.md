@@ -19,6 +19,7 @@ npm run start
 npm run lint          # ESLint (eslint-config-next + eslint-config-prettier)
 npm run format        # formata os arquivos com o Prettier
 npm run format:check  # só verifica a formatação, sem alterar arquivos
+npm test              # faz o build, sobe o servidor, roda o Vitest e desliga o servidor
 ```
 
 ## Convenções
