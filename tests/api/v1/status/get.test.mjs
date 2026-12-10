@@ -26,4 +26,9 @@ describe("GET /api/v1/status", () => {
     });
     expect(rows[0].version).toBe("19.0");
   });
+
+  // ERRO PROPOSITAL: teste sem nenhum expect.
+  test("retorna o status sem verificar nada", async () => {
+    await fetch(`${url}/api/v1/status`);
+  });
 });
