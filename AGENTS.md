@@ -19,7 +19,10 @@ npm run start
 npm run lint          # ESLint (eslint-config-next + eslint-config-prettier)
 npm run format        # formata os arquivos com o Prettier
 npm run format:check  # só verifica a formatação, sem alterar arquivos
-npm test              # faz o build, sobe o servidor, roda o Vitest e desliga o servidor
+npm test              # sobe o Postgres, faz o build, liga o servidor, roda o Vitest e desliga o servidor
+npm run services:up   # sobe o Postgres local no Docker (credenciais em .env.development)
+npm run services:stop # para o container do Postgres
+npm run services:down # remove o container do Postgres
 ```
 
 ## Convenções
@@ -28,3 +31,4 @@ npm test              # faz o build, sobe o servidor, roda o Vitest e desliga o 
 - Sempre responda em português.
 - Textos, commits e interface ficam em português.
 - Antes de commitar, rode `npm run format` e `npm run lint`; o código deve passar sem erros.
+- Toda rota precisa de um teste E2E em `tests/` que acessa o servidor e o banco de dados de verdade, sem mocks. O `npm test` sobe o Postgres, faz o build, liga o servidor e roda os testes.
