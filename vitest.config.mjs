@@ -13,6 +13,8 @@ export default defineConfig({
   },
   test: {
     env: variaveis,
+    // Um teste só passa se executar pelo menos um expect.
+    expect: { requireAssertions: true },
     globalSetup: "./tests/servidor.mjs",
   },
 });
