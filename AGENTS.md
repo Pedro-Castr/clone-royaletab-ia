@@ -32,3 +32,10 @@ npm run services:down # remove o container do Postgres
 - Textos, commits e interface ficam em português.
 - Antes de commitar, rode `npm run format` e `npm run lint`; o código deve passar sem erros.
 - Toda rota precisa de um teste E2E em `tests/` que acessa o servidor e o banco de dados de verdade, sem mocks. O `npm test` sobe o Postgres, faz o build, liga o servidor e roda os testes.
+
+## Fluxo de trabalho (GitHub Flow)
+
+- Nunca commite direto na `main`.
+- Sempre crie a branch a partir da `main` atualizada: `git switch main && git pull --ff-only && git switch -c <nome-da-branch>`.
+- Faça commits na branch, dê push e abra um pull request para a `main`.
+- Depois do merge, apague a branch remota e a local: `git switch main && git pull --ff-only && git push origin --delete <nome-da-branch> && git branch -d <nome-da-branch>`.
